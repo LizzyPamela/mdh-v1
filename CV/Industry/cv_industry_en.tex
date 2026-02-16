@@ -1,0 +1,103 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+\titleformat{\section}{\large\bfseries\uppercase}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{*1.3}{*0.4}
+\pagenumbering{gobble}
+
+\newcommand{\cvname}[1]{
+  \begin{center}\Huge\textbf{#1}\end{center}
+  \vspace{-0.5em}\hrule height 0.4pt width \textwidth\vspace{0.5em}
+}
+\newcommand{\cvcontact}[3]{
+  \begin{center}
+    #1\\#2\\#3
+  \end{center}
+  \vspace{-0.5em}\hrule height 0.4pt width \textwidth\vspace{0.5em}
+}
+\newcommand{\cvrole}[4]{
+  \vspace{0.2em}
+  \noindent\begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & \textbf{#2}\\
+    \textit{#3} & \textit{#4}
+  \end{tabular*}\vspace{0.1em}
+}
+
+\begin{document}
+
+\cvname{Lizzy Pamela Mejía Mejía}
+\cvcontact{Comayagua, Honduras}{+504 8814-5882 \,|\, 02lizzymejia12@gmail.com}{LinkedIn: \href{https://www.linkedin.com/in/lizzy-pamela-mejia-mejia-932605270}{lizzy-pamela-mejia-mejia-932605270} \,|\, GitHub: \href{https://github.com/LizzyPamela}{github.com/LizzyPamela} \,|\, Website: \href{https://lizzy.scrips.com}{lizzy.scrips.com}}
+
+\vspace{-0.4em}
+\begin{center}
+\textit{Systems Engineering student targeting software/data internships. Hands-on experience with Python, SQL, data validation/cleaning, and technical documentation—delivering structured outputs that support implementation and decision-making.}\end{center}
+
+\section{RELEVANT EXPERIENCE}
+
+\cvrole{UNAH  — DICIHT Fellowship 2025}{Comayagua (Hybrid)}{Undergraduate Research Scholar}{Jun 2025 -- Present}
+\begin{itemize}[leftmargin=*,nosep]
+  \item Designed and implemented SDG-6-aligned technology proposals (Clean Water and Sanitation), translating local needs into technical components and planning inputs.
+  \item Conducted data analysis and organization to support diagnostics and prioritization of water management challenges.
+  \item Contributed to system modeling, technical diagnostics, and digital strategy planning with traceable documentation.
+  \item Additional track: applied participatory methods and digital documentation tools in rural communities for climate resilience education.
+\end{itemize}
+
+\cvrole{FRENAEL \& European Union (Czechia)}{Tegucigalpa (Remote)}{Research Assistant — Disinformation}{Jul 2025 -- Nov 2025}
+\begin{itemize}[leftmargin=*,nosep]
+  \item Contributed to research proposal design and analysis focused on strategies and tools to detect and counter fake news and disinformation.
+  \item Supported dissemination efforts to promote critical thinking and digital literacy.
+\end{itemize}
+
+\cvrole{USAID — Conservation International (DAI) | Creating My Future Aquí}{Tegucigalpa (Hybrid)}{Intern — Coordination and Data}{Sep 2024 -- Dec 2024}
+\begin{itemize}[leftmargin=*,nosep]
+  \item Supported coordination of education and youth development initiatives with operational follow-up and documentation.
+  \item Managed participant data collection, validation, registration, and updates to ensure accuracy and traceability.
+  \item Prepared reports and maintained supporting documentation for basic monitoring and evaluation (M\&E).
+\end{itemize}
+ 
+\cvrole{Junior Achievement}{Tegucigalpa}{Technical Internship — Salesforce}{Feb 2024 -- Jun 2024}
+\begin{itemize}[leftmargin=*,nosep]
+  \item Supported planning and ongoing operational maintenance using Salesforce by tracking and updating key information and activities.
+\end{itemize}
+
+\section{SKILLS}
+
+\begin{itemize}[leftmargin=*,nosep]
+  \item \textbf{Backend:} JavaScript (Node.js, Express, Sequelize) (Operational); Swagger/OpenAPI (Familiarity)
+  \item \textbf{Data:} Data analysis (Operational); SQL (Familiarity); survey data collection, data validation/cleaning, digitization and tabulation (Operational)
+  \item \textbf{Tools:} Git (Familiarity); GitHub (Familiarity); Google Colab, Kaggle (Familiarity)
+  \item \textbf{Delivery:} Project management (Operational); Scrum (Familiarity); technical documentation and reporting (Operational)
+  \item \textbf{Languages:} Spanish (Native), English (C1), German (A1)
+\end{itemize}
+
+\section{EDUCATION}
+
+\cvrole{Fundación Universitaria Konrad Lorenz}{}{Associate's Degree — Computer Technology / Computer Systems Technology}{Jan 2026 -- In progress}
+\cvrole{Universidad Nacional Autónoma de Honduras (UNAH)}{Comayagua, Honduras}{B.Sc. in Systems Engineering (in progress)}{In progress}
+\cvrole{Universidad Nacional Autónoma de Honduras (UNAH)}{Comayagua,Honduras}{Business Administration (in progress)}{In progress}
+\cvrole{Instituto Dr. Lorenzo Cervantes}{}{Bilingual Executive Assistant; Assistant Management; Teaching English as a Second (ESL)}{Feb 2018 -- Nov 2020}
+
+\section{HONORS (SELECTED)}
+\begin{itemize}[leftmargin=*,nosep]
+  \item UNAH — Undergraduate Research Scholarship (2025--2026).
+  \item \textbf{SENACIT/IHCIETI} — Talento TIC Scholarship for Digital Development in Latin America and the Caribbean (Oct 2024 -- Apr 2025).
+  \item \textbf{SENACIT/IHCIETI} — Junior Researchers Training Program 2024 (May 2024 -- Nov 2024).
+  \item Aspire Institute — Aspire Leadership Program (2025).
+\end{itemize}
+
+
+\section{SELECTED TRAINING}
+\begin{itemize}[leftmargin=*,nosep]
+  \item AWS fundamentals 
+  \item NDG Linux Essentials
+  \item Power BI fundamentals 
+\end{itemize}
+
+\end{document}

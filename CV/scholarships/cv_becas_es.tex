@@ -1,0 +1,133 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=0.5in]{geometry}
+\usepackage{titlesec}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+
+\titleformat{\section}{\large\bfseries\uppercase}{}{0em}{}[\titlerule]
+\titlespacing*{\section}{0pt}{*1.3}{*0.4}
+\pagenumbering{gobble}
+
+\newcommand{\cvname}[1]{
+  \begin{center}\Huge\textbf{#1}\end{center}
+  \vspace{-0.5em}\hrule height 0.4pt width \textwidth\vspace{0.5em}
+}
+\newcommand{\cvcontact}[3]{
+  \begin{center}
+    #1\\#2\\#3
+  \end{center}
+  \vspace{-0.5em}\hrule height 0.4pt width \textwidth\vspace{0.5em}
+}
+\newcommand{\cvrole}[4]{
+  \vspace{0.2em}
+  \noindent\begin{tabular*}{\textwidth}{@{}l@{\extracolsep{\fill}}r@{}}
+    \textbf{#1} & \textbf{#2}\\
+    \textit{#3} & \textit{#4}
+  \end{tabular*}\vspace{0.1em}
+}
+
+\begin{document}
+
+\cvname{Lizzy Pamela Mejía Mejía}
+\cvcontact{Comayagua, Honduras}{+504 8814-5882 \,|\, 02lizzymejia12@gmail.com}{LinkedIn: \href{https://www.linkedin.com/in/lizzy-pamela-mejia-mejia-932605270}{lizzy-pamela-mejia-mejia-932605270} \,|\, GitHub: \href{https://github.com/LizzyPamela}{github.com/LizzyPamela} \,|\, Website: \href{https://lizzy.scrips.com}{lizzy.scrips.com}}
+
+\vspace{-0.4em}
+\begin{center}
+\textit{Estudiante de Ingeniería en Sistemas con enfoque en investigación e experiencia interdisciplinaria en proyectos alineados a ODS. Fortalezas en organización/análisis de datos, reporte técnico y traducción de necesidades comunitarias en datasets listos para investigación y entregables accionables.}
+\end{center}
+
+\section{INVESTIGACIÓN Y EXPERIENCIA ACADÉMICA}
+
+\cvrole{UNAH/DICIHT Fellowship Program 2025 — UNAH}{Comayagua (Híbrido)}{Undergraduate Research Scholar}{Jun 2025 -- Presente}
+\begin{itemize}[leftmargin=*,nosep]
+  \item \textbf{Proyecto I (Crisis climática y mujeres Lenca):} métodos participativos y documentación digital; apoyo a recolección/organización de datos; colaboración en contenidos educativos para talleres de resiliencia.
+  \item \textbf{Proyecto II (Sistemas inteligentes y sostenibilidad hídrica):} propuestas tecnológicas alineadas con ODS 6; análisis de datos para retos de gestión local del agua; modelado de sistemas y diagnósticos técnicos.
+  \item Supervisión/asesoría: M.Sc. Zarela Alvarado (Proyecto I) y Ph.D. Óscar Hernández (Proyecto II).
+\end{itemize}
+
+\cvrole{FRENAEL \& Unión Europea (Chequia)}{Tegucigalpa (Remoto)}{Asistente de Investigación — Desinformación}{Jul 2025 -- Nov 2025}
+\begin{itemize}[leftmargin=*,nosep]
+  \item Aporté al diseño y análisis de propuesta de investigación sobre detección y combate de noticias falsas y desinformación.
+  \item Apoyé la difusión de hallazgos para pensamiento crítico y alfabetización digital.
+\end{itemize}
+
+\section{LIDERAZGO Y VOLUNTARIADO}
+
+\cvrole{Universidad Nacional Autónoma de Honduras (UNAH) — CURC}{UNAH Campus Comayagua}{Presidenta — Red de Tutores Académicos en Sistemas (RTAS)}{Jun 2025 -- Presente}
+\begin{itemize}[leftmargin=*,nosep]
+  \item Brindo tutorías y acompañamiento académico a estudiantes, reforzando contenidos clave, resolviendo dudas y promoviendo hábitos de estudio para mejorar rendimiento y permanencia estudiantil.
+\end{itemize}
+
+\cvrole{Cruz Roja Hondureña (Banco de Sangre)}{La Paz, Honduras}{Analista (Voluntaria) — Iniciativas comunitarias de salud}{Nov 2024 -- Ago 2025}
+\begin{itemize}[leftmargin=*,nosep]
+  \item Apoyé iniciativas comunitarias de salud con enfoque en prevención del dengue y bienestar local.
+  \item Contribuí en coordinación y ejecución de actividades comunitarias; mejora de procesos de encuestas; digitalización y tabulación de resultados para análisis.
+  \item Brindé apoyo administrativo (documentación y logística) y colaboración con equipos de campo para promover prácticas de prevención y salud básica.
+\end{itemize}
+
+\cvrole{Universidad Nacional Autónoma de Honduras (UNAH)}{Honduras}{Secretaria General de Facultad — Ingeniería en Sistemas (Gobernanza estudiantil)}{Jun 2024 -- Ago 2025}
+\begin{itemize}[leftmargin=*,nosep]
+  \item Apoyé la gobernanza académica y estudiantil: coordiné comunicaciones oficiales, documenté reuniones y acuerdos, y organicé seguimiento administrativo.
+  \item Contribuí a una coordinación transparente y oportuna entre estudiantes, docentes y autoridades de la carrera.
+\end{itemize}
+
+\cvrole{USAID}{Comayagua, Honduras}{Voluntaria General — Central American Service Corps (CASC)}{Abr 2024 -- Jun 2024}
+\begin{itemize}[leftmargin=*,nosep]
+  \item Participación como voluntaria general en el programa CASC (detalle de funciones pendiente de documentar en BD).
+\end{itemize}
+
+\cvrole{Jóvenes Universitarios Voluntarios}{Tegucigalpa, Honduras (Remoto)}{Voluntaria General — Jóvenes Universitarios Voluntarios por la Paz (Cohorte IV Online)}{Abr 2024 -- Ago 2024}
+\begin{itemize}[leftmargin=*,nosep]
+  \item Participación como voluntaria general en cohorte online (detalle de funciones pendiente de documentar en BD).
+\end{itemize}
+
+\cvrole{Universidad Nacional Autónoma de Honduras (UNAH)}{UNAH Campus Comayagua}{Fundadora — Herederas del Cambio Universitario (HECAU)}{Ene 2024 -- Presente}
+\begin{itemize}[leftmargin=*,nosep]
+  \item Fundé HECAU, iniciativa estudiantil enfocada en liderazgo, mentoría e impacto comunitario.
+  \item Coordino planificación estratégica, alianzas y ejecución de proyectos; lidero reclutamiento y formación; y superviso actividades que fortalecen participación estudiantil y responsabilidad social.
+\end{itemize}
+
+\cvrole{Women Tech Makers}{Tegucigalpa, Honduras}{Voluntaria General — 8M 2023}{Mar 2023}
+\begin{itemize}[leftmargin=*,nosep]
+  \item Apoyo logístico en actividad conmemorativa anual del Día Internacional de la Mujer (8M).
+\end{itemize}
+
+
+\section{HABILIDADES}
+\begin{itemize}[leftmargin=*,nosep]
+  \item \textbf{Investigación:} diseño de propuesta; métodos participativos; documentación y sistematización; análisis de datos (Operativo)
+  \item \textbf{Gestión:} gestión de proyectos (Operativo); coordinación; comunicación institucional; reportería
+  \item \textbf{Técnico:} Node.js/Express/Sequelize (Operativo); SQL (Familiaridad); Git/GitHub (Familiaridad); Swagger/OpenAPI (Familiaridad)
+  \item \textbf{Idiomas:} Español (Nativo), Inglés (C1), Alemán (A1)
+\end{itemize}
+
+\section{EDUCACIÓN}
+\cvrole{Fundación Universitaria Konrad Lorenz}{}{Asociado en Tecnología de Computadoras / Tecnología de Sistemas Computacionales}{Jan 2026 -- Jun 2026}
+\cvrole{Universidad Nacional Autónoma de Honduras (UNAH)}{Comayagua, Honduras}{Ingeniería en Sistemas (en curso)}{En curso}
+\cvrole{Universidad Nacional Autónoma de Honduras (UNAH)}{Comayagua,Honduras}{Administración de Empresas (en curso)}{En curso}
+\cvrole{Instituto Dr. Lorenzo Cervantes}{}{Formación: Asistente Ejecutiva Bilingüe; Asistente de Gestión; Inglés como Lengua Extranjera (ESL)}{Feb 2018 -- Nov 2020}
+
+\section{BECAS, PROGRAMAS Y RECONOCIMIENTOS}
+
+\begin{itemize}[leftmargin=*,nosep]
+  \item \textbf{UNAH} — Beca de Investigación de Pregrado (May 2025 -- Mar 2026).
+  \item \textbf{SENACIT/IHCIETI} — Beca Talento TIC para el Desarrollo Digital de Latinoamérica y el Caribe (Oct 2024 -- Apr 2025).
+  \item \textbf{SENACIT/IHCIETI} — Programa de Formación de Investigadores Junior 2024 (May 2024 -- Nov 2024).
+  \item \textbf{ISFiT} — ISFiT Alumni 2025 (Mar 2025).
+  \item \textbf{Aspire Institute} — Aspire Leadership Program 2025 (Jan 2025 -- Mar 2025).
+  \item \textbf{JA Américas} — Junior Achievement, Beca Mujer Digital (Jul 2023 -- Feb 2024).
+  \item \textbf{Fundación Grupo Terra \& Samsung} — Beca Samsung Innovation Campus (May 2023 -- Jul 2023).
+  \item \textbf{Oracle Next Education (ONE)} — ONE F2 T5 Front-end (Apr 2023 -- Oct 2023).
+  \item \textbf{IHCI} — English Access Microscholarship Program Honduras (\textit{Sep 2019 -- Nov 2020}).
+  \item \textbf{Olimpiadas de Matemáticas} — Campeonísimo de Matemáticas “Eri Imai” (\textit{2014}).
+  \item \textbf{Olimpiadas de Matemáticas} — Participación (\textit{2014}).
+  \item \textbf{Olimpiadas de Matemáticas} — II Ronda Clasificatoria (\textit{2017}).
+\end{itemize}
+
+
+
+\end{document}
